@@ -12,6 +12,16 @@ The goal of this portfolio is to demonstrate my skills as a Junior QA Tester, in
 
 ---
 
+## Portfolio Context
+
+All projects included in this repository were created for **academic and practice purposes** as part of my Software Engineering studies.
+
+Some projects analyze existing applications in order to practice software testing techniques, while others are based on **prototype or fictional systems** created for learning and testing exercises.
+
+The objective of these projects is to demonstrate QA skills such as test case design, test execution, bug reporting, and documentation.
+
+---
+
 ## Projects Included
 
 - MFA Authentication Testing  
@@ -24,7 +34,7 @@ The goal of this portfolio is to demonstrate my skills as a Junior QA Tester, in
 
 ### Description
 
-This project focuses on testing a Multi-Factor Authentication (MFA) system similar to Microsoft Authenticator.
+This project focuses on testing a Multi-Factor Authentication (MFA) system similar to the functionality used in the Microsoft Authenticator application.
 
 The objective was to validate the security of the authentication process and ensure the system correctly handles verification codes, login flows, and error messages.
 
@@ -44,7 +54,7 @@ The tests covered:
 - Device: Redmi Note 14 Pro+ 5G  
 - OS: Android 15  
 - Network: Mobile data  
-- Application: Microsoft Authenticator  
+- Application analyzed: Microsoft Authenticator  
 
 ### Test Cases
 
@@ -71,7 +81,8 @@ The system does not correctly show the message indicating that the verification 
 
 ### Description
 
-Mercado Abierto RD is a digital platform designed to allow informal sellers in the Dominican Republic to offer products and services online.
+Mercado Abierto RD is a **fictional digital marketplace prototype** designed for academic purposes.  
+The interface of the platform was created using Figma and used as a base to practice login functionality testing.
 
 This project focuses on testing the login functionality to validate user authentication and error handling.
 
@@ -108,7 +119,7 @@ This prevents users from recovering their accounts.
 
 ### Description
 
-This project analyzes the purchase flow in the Temu mobile application.
+This project analyzes the purchase flow in the Temu mobile application **for learning and testing practice purposes**.
 
 The objective was to validate the main steps of the purchasing process and identify possible usability or functional issues.
 
@@ -130,11 +141,11 @@ The objective was to validate the main steps of the purchasing process and ident
 
 The testing process followed these steps:
 
-1. Requirement analysis
-2. Test case design
-3. Test execution
-4. Bug reporting
-5. Documentation of results
+1. Requirement analysis  
+2. Test case design  
+3. Test execution  
+4. Bug reporting  
+5. Documentation of results  
 
 ---
 
