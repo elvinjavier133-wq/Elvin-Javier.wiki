@@ -1,4 +1,4 @@
-# QA Testing Portfolio – Elvin Javier
+# QA Testing (manual) Portfolio – Elvin Javier
 
 This repository contains several Quality Assurance testing projects focused on functional testing, negative testing, and bug reporting.
 
